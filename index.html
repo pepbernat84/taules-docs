@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taules: Matemàtiques i Veu — Suport i Informació</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <style>
+        :root {
+            --bg: #fbfbfd;
+            --card: #ffffff;
+            --text: #1d1d1f;
+            --text-secondary: #424245;
+            --muted: #6e6e73;
+            --border: #e5e5ea;
+            --orange: #f27e24;
+            --blue: #3485f6;
+            --blue-soft: #eef5ff;
+            --orange-soft: #fff4ec;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 36px 20px 56px;
+        }
+        .card {
+            background: var(--card);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.045);
+            border: 1px solid var(--border);
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            border-radius: 22.37%;
+            box-shadow: 0 8px 24px rgba(29, 29, 31, 0.12);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            flex-shrink: 0;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--blue-soft);
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            letter-spacing: 0.01em;
+        }
+        h1 {
+            margin: 0 0 6px;
+            font-size: 30px;
+            line-height: 1.18;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            margin: 0;
+            font-size: 17px;
+            color: var(--muted);
+            font-weight: 500;
+        }
+        h2 {
+            margin: 0 0 16px;
+            font-size: 20px;
+            letter-spacing: -0.01em;
+            color: var(--text);
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .feature {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px 18px;
+        }
+        .feature-title {
+            font-weight: 700;
+            font-size: 15px;
+            margin: 0 0 4px;
+            color: var(--text);
+        }
+        .feature p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        .faq-item + .faq-item {
+            margin-top: 18px;
+            padding-top: 18px;
+            border-top: 1px solid #f0f0f5;
+        }
+        .faq-item h3 {
+            margin: 0 0 6px;
+            font-size: 16px;
+            color: var(--text);
+        }
+        .faq-item p {
+            margin: 0;
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: opacity 0.15s ease;
+        }
+        .btn:hover { opacity: 0.88; }
+        .btn-primary {
+            background: var(--orange);
+            color: #ffffff;
+        }
+        .btn-secondary {
+            background: var(--blue-soft);
+            color: var(--blue);
+        }
+        footer {
+            margin-top: 28px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--muted);
+        }
+        footer a {
+            color: var(--blue);
+            text-decoration: none;
+        }
+        footer a:hover { text-decoration: underline; }
+        @media (max-width: 640px) {
+            body { padding: 20px 14px 40px; }
+            .card { padding: 24px 20px; }
+            .hero { flex-direction: column; text-align: center; gap: 16px; }
+            h1 { font-size: 25px; }
+            .features-grid { grid-template-columns: 1fr; }
+            .actions { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header class="card hero">
+        <img src="icon.png" alt="Icona de Taules" class="app-icon">
+        <div>
+            <span class="badge">Educació Primària · 4+ · Sense anuncis</span>
+            <h1>Taules: Matemàtiques i Veu</h1>
+            <p class="subtitle">Aprèn jugant i amb la teva pròpia veu</p>
+        </div>
+    </header>
+
+    <section class="card">
+        <h2>Què ofereix Taules?</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <p class="feature-title">Reconeixement de veu en català</p>
+                <p>Practica responent en veu alta amb processament prioritari al propi dispositiu (suporta variants balear i valencià) i teclat numèric alternatiu.</p>
+            </div>
+            <div class="feature">
+                <p class="feature-title">Metodologia Innovamat</p>
+                <p>Inclou La Graella del 100, Els Amics del 100, el Model d'Àrea Expandida i la Divisió amb Residu per comprendre les operacions.</p>
+            </div>
+            <div class="feature">
+                <p class="feature-title">Mode Duel 1v1 cara a cara</p>
+                <p>Competeix a pantalla dividida a 180° amb amics, germans o a l'aula en iPhone, dispositius plegables i iPad.</p>
+            </div>
+            <div class="feature">
+                <p class="feature-title">Fitxes A4 amb correcció per càmera</p>
+                <p>Genera i imprimeix fitxes en paper amb codi QR i corregeix-les a l'instant de manera local al dispositiu amb Apple Vision.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Preguntes freqüents (FAQ)</h2>
+        <div class="faq-item">
+            <h3>Com funciona el reconeixement de veu?</h3>
+            <p>En iniciar la pràctica, l'app et demanarà permís per accedir al micròfon i al reconeixement de veu en català (incloent-hi variants balear i valencià). Si en algun moment prefereixes practicar en silenci, pots activar el teclat numèric alternatiu.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Com es corregeixen les fitxes en paper?</h3>
+            <p>Obre l'apartat «Fitxes» des del carnet, genera un full A4 personalitzat (que incorpora un codi QR amb les solucions) i, un cop resolta a mà, escaneja-la amb el botó «Revisar Foto» per obtenir la correcció automàtica localment al dispositiu.</p>
+        </div>
+        <div class="faq-item">
+            <h3>L'app funciona sense Internet i és segura per a infants?</h3>
+            <p>Sí. Taules funciona fora de línia, no conté publicitat ni compres integrades, no requereix registre ni comptes d'usuari i no recull ni comparteix dades personals.</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Suport i contacte</h2>
+        <p style="margin: 0; font-size: 15px; color: var(--text-secondary);">
+            Tens cap dubte tècnic, suggeriment didàctic o consulta per al teu centre educatiu? Escriu-nos directament i t'atendrem encantats.
+        </p>
+        <div class="actions">
+            <a class="btn btn-primary" href="mailto:pepbernat@gmail.com">Contactar per correu (pepbernat@gmail.com)</a>
+            <a class="btn btn-secondary" href="privadesa.html">Política de Privadesa</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Taules — Desenvolupat per a l'Educació Primària ·
+        <a href="privadesa.html">Política de Privadesa</a>
+    </footer>
+</body>
+</html>
