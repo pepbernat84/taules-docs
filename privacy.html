@@ -114,12 +114,15 @@
         <p>L'aplicació <strong>Taules</strong> ha estat dissenyada amb el compromís ferm de protegir la privadesa dels infants, famílies i docents, complint estrictament amb el Reglament General de Protecció de Dades (RGPD/GDPR), la Children's Online Privacy Protection Act (COPPA) i les directrius per a la Categoria Infantil d'Apple (Apple Kids Category).</p>
 
         <h2>1. No recollida de dades personals</h2>
-        <p>Taules <strong>NO</strong> recull, emmagatzema, transmet ni comparteix cap informació d'identificació personal (com ara noms reals, adreces de correu electrònic, ubicació geogràfica, identificadors de dispositiu o adreces IP).</p>
+        <p>Taules <strong>NO</strong> recull, emmagatzema, transmet ni comparteix cap informació d'identificació personal (com ara noms reals, adreces de correu electrònic, ubicació geogràfica, identificadors de dispositiu o adreces IP). L'única informació que pot sortir del dispositiu és l'àudio de les respostes, en el cas que s'explica a l'apartat 2.</p>
 
         <h2>2. Ús del Micròfon i Reconeixement de Veu</h2>
         <ul>
             <li>L'aplicació sol·licita permís per utilitzar el micròfon i el reconeixement de veu exclusivament per escoltar i validar les respostes matemàtiques de l'alumne durant les sessions de pràctica interactiva.</li>
-            <li>Les transcripcions d'àudio es processen <strong>prioritàriament de manera local al dispositiu</strong> (<em>on-device processing</em>) mitjançant el marc natiu Apple Speech; únicament en dispositius sense paquet local disponible el sistema operatiu gestiona el reconeixement de forma efímera. L'aplicació no emmagatzema ni envia enregistraments de veu a servidors externs ni a tercers.</li>
+            <li>El reconeixement de veu el fa Apple Speech, el sistema de reconeixement d'Apple, <strong>prioritàriament al mateix dispositiu</strong>. En aquest cas, la veu no en surt.</li>
+            <li>Si el dispositiu no té disponible el reconeixement local en català, <strong>l'àudio de les respostes es pot enviar per Internet als servidors d'Apple</strong> per convertir-lo en text. Apple el tracta segons la seva <a href="https://www.apple.com/legal/privacy/">política de privadesa</a>.</li>
+            <li>Taules no desa cap enregistrament de veu. El desenvolupador no rep ni pot escoltar l'àudio, i l'app no l'envia a ningú més que a Apple en el cas anterior.</li>
+            <li>La veu és opcional: es pot practicar amb el teclat numèric sense donar permís al micròfon, i el permís es pot retirar en qualsevol moment a la Configuració del dispositiu.</li>
         </ul>
 
         <h2>3. Ús de la Càmera i Galeria de Fotos</h2>
