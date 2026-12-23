@@ -162,9 +162,20 @@
             .features-grid { grid-template-columns: 1fr; }
             .actions { justify-content: center; }
         }
+        .langs { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 14px; margin-bottom: 16px; font-size: 15px; font-weight: 600; }
+        .langs a { color: var(--blue); text-decoration: none; }
+        .langs a:hover { text-decoration: underline; }
+        .langs span { color: var(--muted); }
     </style>
+    <link rel="alternate" hreflang="ca" href="https://pepbernat84.github.io/taules-docs/index.html">
+    <link rel="alternate" hreflang="es" href="https://pepbernat84.github.io/taules-docs/soporte.html">
+    <link rel="alternate" hreflang="en" href="https://pepbernat84.github.io/taules-docs/support.html">
 </head>
 <body>
+    <nav>
+        <div class="langs" role="group" aria-label="Llengua"><span aria-current="page">Català</span> <a href="soporte.html" lang="es" hreflang="es">Castellano</a> <a href="support.html" lang="en" hreflang="en">English</a></div>
+    </nav>
+
     <header class="card hero">
         <img src="icon.png" alt="Icona de Taules" class="app-icon">
         <div>
@@ -178,8 +189,8 @@
         <h2>Què ofereix Taules?</h2>
         <div class="features-grid">
             <div class="feature">
-                <p class="feature-title">Reconeixement de veu en català</p>
-                <p>Practica responent en veu alta amb processament al mateix dispositiu (suporta variants balear i valencià) i teclat numèric alternatiu.</p>
+                <p class="feature-title">Reconeixement de veu en tres llengües</p>
+                <p>Practica responent en veu alta en català (també amb variants balear i valencià), castellà o anglès, amb processament al mateix dispositiu i teclat numèric alternatiu.</p>
             </div>
             <div class="feature">
                 <p class="feature-title">Càlcul amb sentit</p>
@@ -200,7 +211,7 @@
         <h2>Preguntes freqüents (FAQ)</h2>
         <div class="faq-item">
             <h3>Com funciona el reconeixement de veu?</h3>
-            <p>En iniciar la pràctica, l'app et demanarà permís per accedir al micròfon i al reconeixement de veu en català (incloent-hi variants balear i valencià). Si en algun moment prefereixes practicar en silenci, pots activar el teclat numèric alternatiu. La veu es processa només al dispositiu; si no té el reconeixement local en català, es respon amb el teclat numèric. Ho expliquem a la <a href="privadesa.html">política de privadesa</a>.</p>
+            <p>En iniciar la pràctica, l'app et demanarà permís per accedir al micròfon i al reconeixement de veu en la llengua de l'app: català (incloent-hi variants balear i valencià), castellà o anglès. Si en algun moment prefereixes practicar en silenci, pots activar el teclat numèric alternatiu. La veu es processa només al dispositiu; si no té el reconeixement local en aquesta llengua, es respon amb el teclat numèric. Ho expliquem a la <a href="privadesa.html">política de privadesa</a>.</p>
         </div>
         <div class="faq-item">
             <h3>Com es corregeixen les fitxes en paper?</h3>

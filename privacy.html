@@ -29,6 +29,7 @@
         .topbar {
             display: flex;
             justify-content: space-between;
+            flex-wrap: wrap;
             gap: 16px;
             margin-bottom: 16px;
         }
@@ -102,12 +103,19 @@
             .card { padding: 26px 20px; }
             h1 { font-size: 24px; }
         }
+        .langs { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; font-weight: 600; }
+        .langs a { color: var(--blue); text-decoration: none; }
+        .langs a:hover { text-decoration: underline; }
+        .langs span { color: var(--muted); }
     </style>
+    <link rel="alternate" hreflang="ca" href="https://pepbernat84.github.io/taules-docs/privadesa.html">
+    <link rel="alternate" hreflang="es" href="https://pepbernat84.github.io/taules-docs/privacidad.html">
+    <link rel="alternate" hreflang="en" href="https://pepbernat84.github.io/taules-docs/privacy.html">
 </head>
 <body>
     <nav class="topbar">
-        <a class="back-link" href="index.html" hreflang="ca">← Back to Support (in Catalan)</a>
-        <a class="back-link" href="privadesa.html" lang="ca" hreflang="ca">Català</a>
+        <a class="back-link" href="support.html">← Back to Support</a>
+        <div class="langs" role="group" aria-label="Language"><a href="privadesa.html" lang="ca" hreflang="ca">Català</a> <a href="privacidad.html" lang="es" hreflang="es">Castellano</a> <span aria-current="page">English</span></div>
     </nav>
 
     <main class="card">
@@ -124,7 +132,7 @@
         <ul>
             <li>The app asks for permission to use the microphone and speech recognition solely to listen to and check the student's maths answers during interactive practice sessions.</li>
             <li>Speech recognition is performed by Apple Speech, Apple's recognition system, <strong>exclusively on the device itself</strong>. The voice audio does not leave the device.</li>
-            <li>If on-device recognition in Catalan is not available on the device, the app does not use the microphone and answers are typed on the numeric keypad.</li>
+            <li>If on-device recognition in the app's language (Catalan, Spanish or English) is not available on the device, the app does not use the microphone and answers are typed on the numeric keypad.</li>
             <li>Taules does not save any voice recordings or send them to anyone.</li>
             <li>Using voice is optional: students can practise with the numeric keypad without granting microphone permission, and the permission can be withdrawn at any time in the device's Settings.</li>
         </ul>
@@ -146,7 +154,8 @@
 
         <h2>5. Local Storage and Widgets</h2>
         <p>The app stores in the device's internal storage the name entered in the profile (it can be a nickname), the chosen emoji and colour, and the student's progress: stamps, day streak, record, and the history of sessions and answers, including correct answers, mistakes and response times. Some of this data, including the name, is shared with the Taules widget on the same device.</p>
-        <p>Worksheets are printed with the profile name. The QR code contains only the exercises and their solutions, not the name. Worksheets, diplomas and reports only leave the device if someone prints, saves or shares them.</p>
+        <p>Worksheets are printed with the profile name. The QR code contains only the exercises, their solutions and a random worksheet identifier, not the name. Worksheets, diplomas and reports only leave the device if someone prints, saves or shares them.</p>
+        <p>If a teacher uses class mode, the app also stores on the device the class name, the names entered (initials are enough) and each student's worksheets with their marking. Photos of the worksheets are not saved in the app. The teacher can delete a class and everything in it at any time.</p>
         <p>To erase this data, simply delete the app from the device. If you back up the device, backups may include a copy until you delete them or they are replaced.</p>
 
         <h2>6. Data controller and contact</h2>
@@ -159,7 +168,7 @@
 
     <footer>
         &copy; 2026 Taules — Developed for Primary Education ·
-        <a href="index.html" hreflang="ca">← Back to Support (in Catalan)</a>
+        <a href="support.html">← Back to Support</a>
     </footer>
 </body>
 </html>

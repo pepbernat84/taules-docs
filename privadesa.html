@@ -29,6 +29,7 @@
         .topbar {
             display: flex;
             justify-content: space-between;
+            flex-wrap: wrap;
             gap: 16px;
             margin-bottom: 16px;
         }
@@ -102,12 +103,19 @@
             .card { padding: 26px 20px; }
             h1 { font-size: 24px; }
         }
+        .langs { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; font-weight: 600; }
+        .langs a { color: var(--blue); text-decoration: none; }
+        .langs a:hover { text-decoration: underline; }
+        .langs span { color: var(--muted); }
     </style>
+    <link rel="alternate" hreflang="ca" href="https://pepbernat84.github.io/taules-docs/privadesa.html">
+    <link rel="alternate" hreflang="es" href="https://pepbernat84.github.io/taules-docs/privacidad.html">
+    <link rel="alternate" hreflang="en" href="https://pepbernat84.github.io/taules-docs/privacy.html">
 </head>
 <body>
     <nav class="topbar">
         <a class="back-link" href="index.html">← Tornar a Suport</a>
-        <a class="back-link" href="privacy.html" lang="en" hreflang="en">English</a>
+        <div class="langs" role="group" aria-label="Llengua"><span aria-current="page">Català</span> <a href="privacidad.html" lang="es" hreflang="es">Castellano</a> <a href="privacy.html" lang="en" hreflang="en">English</a></div>
     </nav>
 
     <main class="card">
@@ -124,7 +132,7 @@
         <ul>
             <li>L'aplicació sol·licita permís per utilitzar el micròfon i el reconeixement de veu exclusivament per escoltar i validar les respostes matemàtiques de l'alumne durant les sessions de pràctica interactiva.</li>
             <li>El reconeixement de veu el fa Apple Speech, el sistema de reconeixement d'Apple, <strong>exclusivament al mateix dispositiu</strong>. La veu no en surt.</li>
-            <li>Si el dispositiu no té disponible el reconeixement local en català, l'aplicació no fa servir el micròfon i es respon amb el teclat numèric.</li>
+            <li>Si el dispositiu no té disponible el reconeixement local en la llengua de l'app (català, castellà o anglès), l'aplicació no fa servir el micròfon i es respon amb el teclat numèric.</li>
             <li>Taules no desa cap enregistrament de veu ni l'envia a ningú.</li>
             <li>La veu és opcional: es pot practicar amb el teclat numèric sense donar permís al micròfon, i el permís es pot retirar en qualsevol moment a la Configuració del dispositiu.</li>
         </ul>
@@ -146,7 +154,8 @@
 
         <h2>5. Emmagatzematge Local i Ginys</h2>
         <p>L'aplicació desa a la memòria interna del dispositiu el nom que s'escriu al perfil (pot ser un àlies), l'emoji i el color triats, i el progrés: segells, ratxa de dies, rècord i historial de sessions i respostes, amb els encerts, els errors i el temps de resposta. Una part d'aquestes dades, inclòs el nom, es comparteix amb el giny de Taules del mateix dispositiu.</p>
-        <p>Les fitxes porten imprès el nom del perfil. El codi QR conté només les operacions i les solucions, sense el nom. Les fitxes, els diplomes i els informes només surten del dispositiu si algú els imprimeix, els desa o els comparteix.</p>
+        <p>Les fitxes porten imprès el nom del perfil. El codi QR conté només les operacions, les solucions i un identificador aleatori de la fitxa, sense el nom. Les fitxes, els diplomes i els informes només surten del dispositiu si algú els imprimeix, els desa o els comparteix.</p>
+        <p>Si un docent fa servir el mode classe, l'aplicació també desa al dispositiu el nom de la classe, els noms que hi escriu (poden ser inicials) i les fitxes de cada alumne amb la seva correcció. Les fotografies de les fitxes no es desen a l'aplicació. El docent pot eliminar una classe i tot el que conté en qualsevol moment.</p>
         <p>Per esborrar aquestes dades, n'hi ha prou d'eliminar l'aplicació del dispositiu. Si feu còpies de seguretat del dispositiu, poden incloure'n una còpia fins que les esborreu o se substitueixin.</p>
 
         <h2>6. Responsable i contacte</h2>

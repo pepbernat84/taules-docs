@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taules: Matemáticas y Voz — Soporte e Información</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <style>
+        :root {
+            --bg: #fbfbfd;
+            --card: #ffffff;
+            --text: #1d1d1f;
+            --text-secondary: #424245;
+            --muted: #6e6e73;
+            --border: #e5e5ea;
+            --orange: #f27e24;
+            --blue: #1d64d0;
+            --blue-soft: #eef5ff;
+            --orange-soft: #fff4ec;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 36px 20px 56px;
+        }
+        .card {
+            background: var(--card);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.045);
+            border: 1px solid var(--border);
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            border-radius: 22.37%;
+            box-shadow: 0 8px 24px rgba(29, 29, 31, 0.12);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            flex-shrink: 0;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--blue-soft);
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            letter-spacing: 0.01em;
+        }
+        h1 {
+            margin: 0 0 6px;
+            font-size: 30px;
+            line-height: 1.18;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            margin: 0;
+            font-size: 17px;
+            color: var(--muted);
+            font-weight: 500;
+        }
+        h2 {
+            margin: 0 0 16px;
+            font-size: 20px;
+            letter-spacing: -0.01em;
+            color: var(--text);
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .feature {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px 18px;
+        }
+        .feature-title {
+            font-weight: 700;
+            font-size: 15px;
+            margin: 0 0 4px;
+            color: var(--text);
+        }
+        .feature p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        .faq-item + .faq-item {
+            margin-top: 18px;
+            padding-top: 18px;
+            border-top: 1px solid #f0f0f5;
+        }
+        .faq-item h3 {
+            margin: 0 0 6px;
+            font-size: 16px;
+            color: var(--text);
+        }
+        .faq-item p {
+            margin: 0;
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        .faq-item a { color: var(--blue); }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: opacity 0.15s ease;
+        }
+        .btn:hover { opacity: 0.88; }
+        .btn-primary {
+            background: var(--orange);
+            color: var(--text);
+        }
+        .btn-secondary {
+            background: var(--blue-soft);
+            color: var(--blue);
+        }
+        footer {
+            margin-top: 28px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--muted);
+        }
+        footer a {
+            color: var(--blue);
+            text-decoration: none;
+        }
+        footer a:hover { text-decoration: underline; }
+        @media (max-width: 640px) {
+            body { padding: 20px 14px 40px; }
+            .card { padding: 24px 20px; }
+            .hero { flex-direction: column; text-align: center; gap: 16px; }
+            h1 { font-size: 25px; }
+            .features-grid { grid-template-columns: 1fr; }
+            .actions { justify-content: center; }
+        }
+        .langs { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 14px; margin-bottom: 16px; font-size: 15px; font-weight: 600; }
+        .langs a { color: var(--blue); text-decoration: none; }
+        .langs a:hover { text-decoration: underline; }
+        .langs span { color: var(--muted); }
+    </style>
+    <link rel="alternate" hreflang="ca" href="https://pepbernat84.github.io/taules-docs/index.html">
+    <link rel="alternate" hreflang="es" href="https://pepbernat84.github.io/taules-docs/soporte.html">
+    <link rel="alternate" hreflang="en" href="https://pepbernat84.github.io/taules-docs/support.html">
+</head>
+<body>
+    <nav>
+        <div class="langs" role="group" aria-label="Idioma"><a href="index.html" lang="ca" hreflang="ca">Català</a> <span aria-current="page">Castellano</span> <a href="support.html" lang="en" hreflang="en">English</a></div>
+    </nav>
+
+    <header class="card hero">
+        <img src="icon.png" alt="Icono de Taules" class="app-icon">
+        <div>
+            <span class="badge">Educación Primaria · 4+ · Sin anuncios</span>
+            <h1>Taules: Matemáticas y Voz</h1>
+            <p class="subtitle">Aprende jugando y con tu propia voz</p>
+        </div>
+    </header>
+
+    <section class="card">
+        <h2>¿Qué ofrece Taules?</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <p class="feature-title">Reconocimiento de voz en tres idiomas</p>
+                <p>Practica respondiendo en voz alta en castellano, catalán (también con variantes balear y valenciana) o inglés, con procesamiento en el propio dispositivo y teclado numérico alternativo.</p>
+            </div>
+            <div class="feature">
+                <p class="feature-title">Cálculo con sentido</p>
+                <p>Incluye la Tabla del 100, los Amigos del 100, el Modelo de Área Expandida y la División con Resto para comprender las operaciones.</p>
+            </div>
+            <div class="feature">
+                <p class="feature-title">Modo Duelo 1v1 cara a cara</p>
+                <p>Compite a pantalla dividida a 180° con amigos, hermanos o en el aula en iPhone, dispositivos plegables y iPad.</p>
+            </div>
+            <div class="feature">
+                <p class="feature-title">Fichas A4 con corrección por cámara</p>
+                <p>Genera e imprime fichas en papel con código QR y corrígelas al instante de forma local en el dispositivo con Apple Vision.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Preguntas frecuentes (FAQ)</h2>
+        <div class="faq-item">
+            <h3>¿Cómo funciona el reconocimiento de voz?</h3>
+            <p>Al iniciar la práctica, la app te pedirá permiso para acceder al micrófono y al reconocimiento de voz en el idioma de la app: castellano, catalán (incluidas las variantes balear y valenciana) o inglés. Si en algún momento prefieres practicar en silencio, puedes activar el teclado numérico alternativo. La voz se procesa solo en el dispositivo; si no tiene el reconocimiento local en ese idioma, se responde con el teclado numérico. Lo explicamos en la <a href="privacidad.html">política de privacidad</a>.</p>
+        </div>
+        <div class="faq-item">
+            <h3>¿Cómo se corrigen las fichas en papel?</h3>
+            <p>Abre el apartado «Fichas» desde el carné, genera una hoja A4 personalizada (que incorpora un código QR con las soluciones) y, una vez resuelta a mano, hazle una foto en la que se vean los cuatro códigos de las esquinas con el botón «Revisar Foto» para obtener la corrección automática localmente en el dispositivo.</p>
+        </div>
+        <div class="faq-item">
+            <h3>¿La app funciona sin Internet y es segura para niños?</h3>
+            <p>Sí. Taules funciona sin conexión. No contiene publicidad ni compras integradas, no requiere registro ni cuentas de usuario y el desarrollador no recoge datos personales.</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Soporte y contacto</h2>
+        <p style="margin: 0; font-size: 15px; color: var(--text-secondary);">
+            ¿Tienes alguna duda técnica, sugerencia didáctica o consulta para tu centro educativo? Escríbenos directamente y te atenderemos encantados.
+        </p>
+        <div class="actions">
+            <a class="btn btn-primary" href="mailto:pepbernat@gmail.com">Contactar por correo (pepbernat@gmail.com)</a>
+            <a class="btn btn-secondary" href="privacidad.html">Política de Privacidad</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Taules — Desarrollado para la Educación Primaria ·
+        <a href="privacidad.html">Política de Privacidad</a>
+    </footer>
+</body>
+</html>
